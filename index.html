@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshat Singh (ShinyGold) | Minecraft Developer</title>
+  <meta name="description" content="Akshat Singh, also known as ShinyGold. I build Minecraft servers, write code, and vibe." />
+  <meta name="theme-color" content="#0a0a0b" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true">
+    <span class="bg-glow__one"></span>
+    <span class="bg-glow__two"></span>
+  </div>
+
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="#top" class="logo" aria-label="ShinyGold, back to top">ShinyGold<span>.</span></a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="personal.html">Personal</a>
+        <a href="#contact">Contact</a>
+        <a class="nav__cta" href="mailto:shingold9311@gmail.com">Say hi</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="personal.html">Personal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--primary" href="mailto:shingold9311@gmail.com">Say hi</a>
+  </div>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow fade-in" style="--d: 100ms">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Available for new projects
+          </p>
+
+          <h1 class="hero__title fade-in" style="--d: 200ms">
+            I build Minecraft servers, write code, and
+            <span class="accent">vibe</span>.
+          </h1>
+
+          <p class="hero__lead fade-in" style="--d: 320ms">
+            Hey, I'm Akshat, also known as ShinyGold. I build servers from
+            scratch, write the code behind them, and turn random ideas into
+            things that actually work.
+          </p>
+
+          <div class="hero__actions fade-in" style="--d: 430ms">
+            <a class="btn btn--primary" href="#work">
+              See my work
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <p class="hero__note fade-in" style="--d: 520ms">
+            Student, gamer, and builder. Co-owner at Surge SMP.
+          </p>
+        </div>
+
+        <aside class="profile-card fade-in" style="--d: 500ms" aria-label="Profile summary">
+          <div class="profile-card__top">
+            <div class="avatar" aria-hidden="true">AS</div>
+            <div class="profile-card__id">
+              <p class="profile-card__name">Akshat Singh</p>
+              <p class="profile-card__tag">@ShinyGold</p>
+            </div>
+            <span class="live"><span class="live__dot" aria-hidden="true"></span>Online</span>
+          </div>
+
+          <div class="profile-card__divider"></div>
+
+          <p class="profile-card__label">Right now</p>
+          <ul class="profile-card__list">
+            <li><span>School</span><span>Student</span></li>
+            <li><span>Surge SMP</span><span>Co-owner</span></li>
+          </ul>
+
+          <div class="profile-card__divider"></div>
+
+          <p class="profile-card__label">Toolbox</p>
+          <div class="mini-tags">
+            <span>Java</span>
+            <span>Paper</span>
+            <span>Spigot</span>
+            <span>Fabric</span>
+            <span>YAML</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Work</p>
+          <h2 class="section__title">Things I've built</h2>
+          <p class="section__sub">A mix of servers, code, and hardware experiments.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__cover project__cover--1">
+              <span class="project__index" aria-hidden="true">01</span>
+              <span class="project__type">Hardware</span>
+            </div>
+            <div class="project__body">
+              <div class="project__title-row">
+                <h3>Energy Producer</h3>
+                <span class="badge badge--soft">Prototype</span>
+              </div>
+              <p>An early build where stepping on a pressure plate makes power. The harder you step, the more energy it produces.</p>
+              <div class="tags"><span>Sensors</span><span>Physics</span></div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__cover project__cover--2">
+              <span class="project__index" aria-hidden="true">02</span>
+              <span class="project__type">Hardware</span>
+            </div>
+            <div class="project__body">
+              <div class="project__title-row">
+                <h3>Air Cleaner</h3>
+                <span class="badge">Finalist</span>
+              </div>
+              <p>A working air cleaner I built for a competition. It took me to the district level and I finished as a finalist.</p>
+              <div class="tags"><span>Environment</span><span>Competition</span></div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__cover project__cover--3">
+              <span class="project__index" aria-hidden="true">03</span>
+              <span class="project__type">Server</span>
+            </div>
+            <div class="project__body">
+              <div class="project__title-row">
+                <h3>Surge SMP</h3>
+                <span class="badge badge--soft">Co-owner</span>
+              </div>
+              <p>I co-own this SMP. I build the systems, help run the staff, and keep things fun for the people who play.</p>
+              <div class="tags"><span>Minecraft</span><span>Community</span></div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__cover project__cover--4">
+              <span class="project__index" aria-hidden="true">04</span>
+              <span class="project__type">Community</span>
+            </div>
+            <div class="project__body">
+              <div class="project__title-row">
+                <h3>Paletiers</h3>
+                <span class="badge badge--soft">Ex-admin</span>
+              </div>
+              <p>I was an admin on a PvP tierlist. We ranked players and tried to keep the ladder fair.</p>
+              <div class="tags"><span>Tierlist</span><span>PvP</span></div>
+            </div>
+          </article>
+
+          <article class="project project--wide reveal">
+            <div class="project__cover project__cover--5">
+              <span class="project__index" aria-hidden="true">05</span>
+              <span class="project__type">Community</span>
+            </div>
+            <div class="project__body">
+              <div class="project__title-row">
+                <h3>Minemen Club</h3>
+                <span class="badge badge--soft">Former helper</span>
+              </div>
+              <p>I was a helper on one of the biggest PvP practice servers, so I know my way around a busy community.</p>
+              <div class="tags"><span>PvP</span><span>Moderation</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section--about" id="about">
+      <div class="wrap about">
+        <div class="about__left">
+          <p class="section__eyebrow reveal">About</p>
+          <h2 class="section__title reveal">A bit about me</h2>
+          <p class="about__lead reveal">
+            I've been around Minecraft servers long enough to know that
+            building them is more fun than playing them.
+          </p>
+
+          <div class="stats reveal">
+            <div class="stat">
+              <span class="stat__num" data-count="5">0</span>
+              <span class="stat__label">Projects and roles</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="1">0</span>
+              <span class="stat__label">SMP co-owned</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="1">0</span>
+              <span class="stat__label">Competition finalist</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__right">
+          <p class="reveal">
+            Hi, I'm Akshat Singh. I'm a student, gamer, builder, and coder, and
+            most people online know me as ShinyGold.
+          </p>
+          <p class="reveal">
+            My favourite part of a server is everything players don't see. I
+            write the code, set up the systems, and stick around long after
+            launch to fix the things nobody noticed yet.
+          </p>
+          <p class="reveal">
+            Outside of servers, I like building odd hardware projects when an
+            idea gets stuck in my head. Some of them turn into competition
+            finalists. Most of them turn into a mess on my desk.
+          </p>
+          <p class="reveal">
+            When I'm not building, I'm usually vibe coding, tweaking something
+            that already works, or hanging out with the communities I help run.
+          </p>
+
+          <a class="btn btn--ghost about__cta reveal" href="personal.html">
+            More about me
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+          </a>
+
+          <div class="roles reveal">
+            <p class="roles__title">Where I've helped</p>
+            <ul>
+              <li>
+                <span class="roles__main"><strong>Co-owner</strong> Surge SMP</span>
+                <span class="pill">Current</span>
+              </li>
+              <li>
+                <span class="roles__main"><strong>Ex-admin</strong> Paletiers</span>
+                <span class="pill pill--muted">Former</span>
+              </li>
+              <li>
+                <span class="roles__main"><strong>Helper</strong> Minemen Club</span>
+                <span class="pill pill--muted">Former</span>
+              </li>
+              <li>
+                <span class="roles__main"><strong>Admin</strong> Various servers</span>
+                <span class="pill pill--muted">Past</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contact reveal">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="contact__title">Got an idea?<br /><span class="accent">Let's talk.</span></h2>
+          <p class="contact__lead">
+            Whether you need a server built, code written, or just want to say
+            hi, I'm always up for a chat.
+          </p>
+
+          <a class="btn btn--primary btn--mail" href="mailto:shingold9311@gmail.com">
+            shingold9311@gmail.com
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+          </a>
+
+          <div class="contact__links">
+            <a class="chip" href="https://github.com/GoldGaming09" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="chip" href="https://www.instagram.com/akshat_singh9311/?hl=en" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+            <button class="chip" type="button" data-copy="gold_gaming09">Discord <span class="chip__value">gold_gaming09</span> <span aria-hidden="true">⧉</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Akshat Singh</span>
+      <span>Made from scratch, no templates.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

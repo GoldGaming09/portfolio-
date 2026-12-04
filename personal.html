@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal | ShinyGold</title>
+  <meta name="description" content="The personal side of Akshat Singh, also known as ShinyGold. Student, gamer, builder, and coder." />
+  <meta name="theme-color" content="#0a0a0b" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="personal.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true">
+    <span class="bg-glow__one"></span>
+    <span class="bg-glow__two"></span>
+  </div>
+
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="index.html" class="logo" aria-label="ShinyGold, back to portfolio">ShinyGold<span>.</span></a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="personal.html" aria-current="page">Personal</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav__cta" href="mailto:shingold9311@gmail.com">Say hi</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="personal.html">Personal</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="btn btn--primary" href="mailto:shingold9311@gmail.com">Say hi</a>
+  </div>
+
+  <main id="top">
+    <!-- ================= PERSONAL HERO ================= -->
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="back-link fade-in" style="--d: 80ms" href="index.html">
+          <span aria-hidden="true">←</span> Back to portfolio
+        </a>
+
+        <p class="eyebrow fade-in" style="--d: 160ms">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Personal page
+        </p>
+
+        <h1 class="page-title fade-in" style="--d: 240ms">
+          Student. Gamer.<br />
+          <span class="accent">Builder.</span>
+        </h1>
+
+        <p class="page-lead fade-in" style="--d: 340ms">
+          I'm a student, and I like to play games and all, but I also like
+          making stuff. This is the side of me that doesn't really fit on a
+          portfolio page.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= SHORT VERSION ================= -->
+    <section class="section section--about" id="short">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">The short version</p>
+          <h2 class="section__title">Four things that describe me</h2>
+          <p class="section__sub">None of these tell the whole story, but together they get close.</p>
+        </div>
+
+        <div class="fact-grid">
+          <article class="fact reveal">
+            <span class="fact__num" aria-hidden="true">01</span>
+            <h3>Student</h3>
+            <p>School comes first, even when I'd rather be building something.</p>
+          </article>
+          <article class="fact reveal">
+            <span class="fact__num" aria-hidden="true">02</span>
+            <h3>Gamer</h3>
+            <p>Minecraft is home, but I'll play most things with friends.</p>
+          </article>
+          <article class="fact reveal">
+            <span class="fact__num" aria-hidden="true">03</span>
+            <h3>Builder</h3>
+            <p>I like turning an idea into something people can actually jump into.</p>
+          </article>
+          <article class="fact reveal">
+            <span class="fact__num" aria-hidden="true">04</span>
+            <h3>Coder</h3>
+            <p>Java mostly, plus whatever else the project needs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT I'M INTO ================= -->
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <p class="section__eyebrow reveal">What I'm into</p>
+          <h2 class="section__title reveal">Games, code, and half finished ideas.</h2>
+        </div>
+
+        <div class="split__body">
+          <p class="reveal">
+            Most of my time goes into Minecraft. I play a lot of PvP, hang out on
+            SMPs, and end up helping run the servers I enjoy. That slowly turned
+            into coding, building systems, and learning how the whole thing works
+            under the hood.
+          </p>
+          <p class="reveal">
+            Outside the game I'm usually studying, playing something else, or
+            starting a project I'll definitely finish this time. The good ones end
+            up on the main page. The rest stay on my desk.
+          </p>
+
+          <div class="tags tags--lg reveal">
+            <span>Minecraft</span>
+            <span>PvP</span>
+            <span>SMPs</span>
+            <span>Java</span>
+            <span>Vibe coding</span>
+            <span>Hardware</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RIGHT NOW ================= -->
+    <section class="section section--about">
+      <div class="wrap split">
+        <div>
+          <p class="section__eyebrow reveal">Right now</p>
+          <h2 class="section__title reveal">What I'm up to</h2>
+        </div>
+
+        <div class="split__body">
+          <ul class="now-list">
+            <li class="reveal">
+              <span class="now-list__label">Student</span>
+              <span>Balancing school with everything else.</span>
+            </li>
+            <li class="reveal">
+              <span class="now-list__label">Co-owner</span>
+              <span>Surge SMP.</span>
+            </li>
+            <li class="reveal">
+              <span class="now-list__label">Building</span>
+              <span>Working on new ideas and helping the servers grow.</span>
+            </li>
+            <li class="reveal">
+              <span class="now-list__label">Playing</span>
+              <span>Minecraft PvP and whatever my friends are on.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GAMES ================= -->
+    <section class="section section--games" id="games">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Games I play</p>
+          <h2 class="section__title">I'm a gamer too</h2>
+          <p class="section__sub">When I'm not building servers, I'm usually in someone else's world. These are most of the games I've played.</p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game reveal"><span class="game__genre">Survival horror</span><span class="game__name">Resident Evil</span></article>
+          <article class="game reveal"><span class="game__genre">Open world</span><span class="game__name">GTA</span></article>
+          <article class="game reveal"><span class="game__genre">FPS</span><span class="game__name">Call of Duty</span></article>
+          <article class="game reveal"><span class="game__genre">FPS</span><span class="game__name">Battlefield</span></article>
+          <article class="game reveal"><span class="game__genre">Tactical FPS</span><span class="game__name">Valorant</span></article>
+          <article class="game reveal"><span class="game__genre">Tactical FPS</span><span class="game__name">CS:GO</span></article>
+          <article class="game reveal"><span class="game__genre">Tactical FPS</span><span class="game__name">CS2</span></article>
+          <article class="game reveal"><span class="game__genre">Survival</span><span class="game__name">ARK: Survival</span></article>
+          <article class="game reveal"><span class="game__genre">Action adventure</span><span class="game__name">Batman: Arkham series</span></article>
+          <article class="game reveal"><span class="game__genre">Co-op adventure</span><span class="game__name">It Takes Two</span></article>
+          <article class="game reveal"><span class="game__genre">Narrative</span><span class="game__name">Detroit: Become Human</span></article>
+          <article class="game reveal"><span class="game__genre">Multiplayer horror</span><span class="game__name">Dead by Daylight</span></article>
+          <article class="game reveal"><span class="game__genre">Horror</span><span class="game__name">Fears to Fathom</span></article>
+          <article class="game reveal"><span class="game__genre">Co-op horror</span><span class="game__name">Phasmophobia</span></article>
+          <article class="game reveal"><span class="game__genre">Horror</span><span class="game__name">The Outlast Trials</span></article>
+          <article class="game reveal"><span class="game__genre">Action RPG</span><span class="game__name">Where Winds Meet</span></article>
+          <article class="game reveal"><span class="game__genre">Action RPG</span><span class="game__name">Warframe</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section">
+      <div class="wrap">
+        <div class="personal-cta reveal">
+          <h2>That's the personal bit.</h2>
+          <p>
+            If you want the projects and the serious stuff, it's all on the main
+            page.
+          </p>
+          <div class="personal-cta__actions">
+            <a class="btn btn--primary" href="index.html#work">
+              See my work
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="mailto:shingold9311@gmail.com">Email me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Akshat Singh</span>
+      <span>Made from scratch, no templates.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
