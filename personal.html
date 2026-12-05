@@ -2,10 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Personal | ShinyGold</title>
   <meta name="description" content="The personal side of Akshat Singh, also known as ShinyGold. Student, gamer, builder, and coder." />
   <meta name="theme-color" content="#0a0a0b" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <script>document.documentElement.classList.add("js");</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -49,7 +56,7 @@
   </div>
 
   <main id="top">
-    <!-- ================= PERSONAL HERO ================= -->
+
     <section class="page-hero">
       <div class="wrap">
         <a class="back-link fade-in" style="--d: 80ms" href="index.html">
@@ -71,10 +78,16 @@
           making stuff. This is the side of me that doesn't really fit on a
           portfolio page.
         </p>
+
+        <div class="hero-links fade-in" style="--d: 420ms">
+          <a class="btn btn--ghost btn--yt" href="https://www.youtube.com/@ShinyGold09" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>
+            YouTube channel
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- ================= SHORT VERSION ================= -->
     <section class="section section--about" id="short">
       <div class="wrap">
         <div class="section__head reveal">
@@ -108,7 +121,6 @@
       </div>
     </section>
 
-    <!-- ================= WHAT I'M INTO ================= -->
     <section class="section">
       <div class="wrap split">
         <div>
@@ -141,7 +153,6 @@
       </div>
     </section>
 
-    <!-- ================= RIGHT NOW ================= -->
     <section class="section section--about">
       <div class="wrap split">
         <div>
@@ -172,7 +183,6 @@
       </div>
     </section>
 
-    <!-- ================= GAMES ================= -->
     <section class="section section--games" id="games">
       <div class="wrap">
         <div class="section__head reveal">
@@ -203,7 +213,181 @@
       </div>
     </section>
 
-    <!-- ================= CTA ================= -->
+    <section class="section section--about" id="competitive">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Competitive</p>
+          <h2 class="section__title">Ranks and stats</h2>
+          <p class="section__sub">
+            Minecraft Java is my main game and I spend most of my time on PvP.
+            I also play Valorant. Here are the ranks, how the ladders work, and
+            links to the live profiles.
+          </p>
+        </div>
+
+        <div class="comp-grid">
+
+          <article class="comp-card comp-card--mc reveal">
+            <div class="comp-card__head">
+              <span class="comp-card__badge" aria-hidden="true">MC</span>
+              <div class="comp-card__titles">
+                <h3>Minecraft Java PvP</h3>
+                <p>PVPHQ · Sword</p>
+              </div>
+              <span class="comp-tag">Ranked</span>
+            </div>
+
+            <div class="comp-rank">
+              <p class="comp-rank__label">Current rank</p>
+              <div class="comp-rank__row">
+                <span class="comp-rank__value">MT3</span>
+                <span class="comp-rank__name">Sword · 16 points</span>
+              </div>
+            </div>
+
+            <ul class="comp-stats">
+              <li><strong>322</strong><span>Matches</span></li>
+              <li><strong>230–92</strong><span>Record</span></li>
+              <li><strong>71.4%</strong><span>Win rate</span></li>
+              <li><strong>2.00</strong><span>K/D</span></li>
+            </ul>
+
+            <p class="comp-copy">
+              The PVPHQ ladder goes from <strong>LT5, MT5, HT5</strong> at the
+              bottom to <strong>LT1, MT1, HT1</strong> at the top. L, M and H
+              mean low, mid and high. HT1 is the best player in the world.
+            </p>
+
+            <div class="tier-board" aria-label="PVPHQ tier ladder, best at the top">
+              <div class="tier-row" style="--i: 1">
+                <span class="tier-row__label"><b>Tier 1</b> · Highest</span>
+                <span class="tier-pills">
+                  <span class="tier-pill">LT1</span>
+                  <span class="tier-pill">MT1</span>
+                  <span class="tier-pill">HT1</span>
+                </span>
+              </div>
+              <div class="tier-row" style="--i: 2">
+                <span class="tier-row__label"><b>Tier 2</b> · Advanced</span>
+                <span class="tier-pills">
+                  <span class="tier-pill">LT2</span>
+                  <span class="tier-pill">MT2</span>
+                  <span class="tier-pill">HT2</span>
+                </span>
+              </div>
+              <div class="tier-row tier-row--current" style="--i: 3">
+                <span class="tier-row__label"><b>Tier 3</b> · Above average</span>
+                <span class="tier-pills">
+                  <span class="tier-pill">LT3</span>
+                  <span class="tier-pill is-current">MT3</span>
+                  <span class="tier-pill">HT3</span>
+                </span>
+              </div>
+              <div class="tier-row" style="--i: 4">
+                <span class="tier-row__label"><b>Tier 4</b> · Average</span>
+                <span class="tier-pills">
+                  <span class="tier-pill">LT4</span>
+                  <span class="tier-pill">MT4</span>
+                  <span class="tier-pill">HT4</span>
+                </span>
+              </div>
+              <div class="tier-row" style="--i: 5">
+                <span class="tier-row__label"><b>Tier 5</b> · Lowest</span>
+                <span class="tier-pills">
+                  <span class="tier-pill">LT5</span>
+                  <span class="tier-pill">MT5</span>
+                  <span class="tier-pill">HT5</span>
+                </span>
+              </div>
+            </div>
+
+            <p class="comp-note">
+              <strong>MT3</strong> is my Sword rank on PVPHQ. The button opens my
+              full profile.
+            </p>
+
+            <a class="btn btn--primary comp-btn" href="https://pvphq.com/player/63904470-8217-48e5-9f4d-fa3f02fe4c9a" target="_blank" rel="noopener">
+              PVPHQ profile
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+            </a>
+          </article>
+
+          <article class="comp-card comp-card--val reveal">
+            <div class="comp-card__head">
+              <span class="comp-card__badge" aria-hidden="true">VAL</span>
+              <div class="comp-card__titles">
+                <h3>Valorant</h3>
+                <p>Riot ID · ShinyGold#Gold</p>
+              </div>
+              <span class="comp-tag">PC</span>
+            </div>
+
+            <div class="comp-rank">
+              <p class="comp-rank__label">Ranks</p>
+              <div class="comp-rank__row">
+                <span class="comp-rank__value comp-rank__value--val">Iron → Radiant</span>
+                <span class="comp-rank__name">9 ranks · 3 divisions each</span>
+              </div>
+            </div>
+
+            <ul class="val-ladder" aria-label="Valorant ranks from Iron to Radiant">
+              <li class="val-row" style="--c: #6b7280; --i: 1">
+                <span class="val-row__name">Iron</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #a97142; --i: 2">
+                <span class="val-row__name">Bronze</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #9ca3af; --i: 3">
+                <span class="val-row__name">Silver</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #f2c14e; --i: 4">
+                <span class="val-row__name">Gold</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #4fd1c5; --i: 5">
+                <span class="val-row__name">Platinum</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #a78bfa; --i: 6">
+                <span class="val-row__name">Diamond</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #34d399; --i: 7">
+                <span class="val-row__name">Ascendant</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row" style="--c: #ff4655; --i: 8">
+                <span class="val-row__name">Immortal</span>
+                <span class="val-row__divs"><i>1</i><i>2</i><i>3</i></span>
+              </li>
+              <li class="val-row val-row--top" style="--c: #ffe9a8; --i: 9">
+                <span class="val-row__name">Radiant</span>
+                <span class="val-row__divs"><span class="val-row__tag">Top 500</span></span>
+              </li>
+            </ul>
+
+            <p class="comp-copy">
+              Iron is the lowest rank and <strong>Radiant</strong> is the
+              highest. Iron through Immortal have three divisions, 1 to 3.
+              Radiant is the top 500 players.
+            </p>
+
+            <p class="comp-note">
+              The button opens my current stats on tracker.gg.
+            </p>
+
+            <a class="btn btn--ghost comp-btn" href="https://tracker.gg/valorant/profile/riot/ShinyGold%23Gold/overview?platform=pc&amp;playlist=competitive&amp;season=d816f426-48ea-f052-117f-9697a155b319" target="_blank" rel="noopener">
+              Valorant stats
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="wrap">
         <div class="personal-cta reveal">

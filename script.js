@@ -1,43 +1,88 @@
-/* ============================================================
-   Akshat Singh, Portfolio interactions
-   ============================================================ */
 (() => {
   const prefersReduced = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  /* ---------- Header state ---------- */
   const header = document.getElementById("header");
+  let scrollTicking = false;
   const onScroll = () => {
-    header.classList.toggle("is-scrolled", window.scrollY > 24);
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => {
+      header.classList.toggle("is-scrolled", window.scrollY > 24);
+      scrollTicking = false;
+    });
   };
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Mobile menu ---------- */
   const menuBtn = document.getElementById("menuBtn");
   const mobileMenu = document.getElementById("mobileMenu");
+  const mobileLinks = mobileMenu.querySelectorAll("a");
+  const canInert = "inert" in HTMLElement.prototype;
   let menuOpen = false;
+  let lockedScrollY = 0;
+
+  const lockScroll = () => {
+    lockedScrollY = window.scrollY || window.pageYOffset;
+    document.body.style.position = "fixed";
+    document.body.style.top = `-${lockedScrollY}px`;
+    document.body.style.left = "0";
+    document.body.style.right = "0";
+    document.body.style.width = "100%";
+    document.body.style.overflow = "hidden";
+  };
+
+  const unlockScroll = () => {
+    const root = document.documentElement;
+    const previousBehavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    document.body.style.position = "";
+    document.body.style.top = "";
+    document.body.style.left = "";
+    document.body.style.right = "";
+    document.body.style.width = "";
+    document.body.style.overflow = "";
+    window.scrollTo(0, lockedScrollY);
+    root.style.scrollBehavior = previousBehavior;
+  };
 
   const setMenu = (open) => {
+    if (open === menuOpen) return;
     menuOpen = open;
     mobileMenu.classList.toggle("is-open", open);
     mobileMenu.setAttribute("aria-hidden", String(!open));
     menuBtn.classList.toggle("is-open", open);
     menuBtn.setAttribute("aria-expanded", String(open));
     menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    document.body.style.overflow = open ? "hidden" : "";
+    if (canInert) mobileMenu.inert = !open;
+    if (open) lockScroll();
+    else unlockScroll();
   };
 
+  if (canInert) mobileMenu.inert = true;
+
   menuBtn.addEventListener("click", () => setMenu(!menuOpen));
-  mobileMenu.querySelectorAll("a").forEach((a) => {
+  mobileLinks.forEach((a) => {
     a.addEventListener("click", () => setMenu(false));
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && menuOpen) setMenu(false);
+    if (e.key === "Escape" && menuOpen) {
+      setMenu(false);
+      menuBtn.focus();
+    }
   });
 
-  /* ---------- Scroll reveal ---------- */
+  const desktopQuery = window.matchMedia("(min-width: 861px)");
+  const onBreakpoint = (e) => {
+    if (e.matches && menuOpen) setMenu(false);
+  };
+  if (desktopQuery.addEventListener) {
+    desktopQuery.addEventListener("change", onBreakpoint);
+  } else if (desktopQuery.addListener) {
+    desktopQuery.addListener(onBreakpoint);
+  }
+
   const revealEls = document.querySelectorAll(".reveal");
 
   if (prefersReduced || !("IntersectionObserver" in window)) {
@@ -60,7 +105,6 @@
     });
   }
 
-  /* ---------- Counters ---------- */
   const counters = document.querySelectorAll(".stat__num");
 
   const animateCount = (el) => {
@@ -97,7 +141,6 @@
     counters.forEach(animateCount);
   }
 
-  /* ---------- Copy Discord username ---------- */
   const toast = document.getElementById("toast");
   let toastTimer;
 
